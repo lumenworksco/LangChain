@@ -1,0 +1,14 @@
+[project]
+name = "langchain-multi-agent"
+version = "0.1.0"
+description = "Multi-agent content pipeline using LangGraph and HuggingFace"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3",
+    "langchain-openai>=0.3",
+    "langgraph>=0.3",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+agents = "src.main:main"
